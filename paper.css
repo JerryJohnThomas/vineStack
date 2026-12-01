@@ -303,6 +303,7 @@ em.acc { color: var(--accent); }
   .top .cta { min-height: 40px; padding: 0 16px; font-size: 11px; }
   .logo { font-size: 24px; }
   .hero { padding-top: 52px; }
-  .hero .eyebrow { font-size: 11px; letter-spacing: .06em; line-height: 1.7; max-width: 30ch; margin: 0 auto; }
+  .hero .eyebrow { font-size: 11px; letter-spacing: .06em; line-height: 1.7; margin: 0 auto; }
   .hero h1 { margin-top: 18px; }
+  .hero .eb2 { display: block; }
 }
