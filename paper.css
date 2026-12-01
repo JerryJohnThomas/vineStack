@@ -311,3 +311,20 @@ em.acc { color: var(--accent); }
   .hero h1 { margin-top: 18px; }
   .hero .eb2 { display: block; }
 }
+
+/* Legal pages: terms, privacy, refund policy */
+.legal .wrap { max-width: 780px; padding-top: 72px; padding-bottom: 120px; }
+.legal h1 { font-size: clamp(48px, 7vw, 92px); line-height: .95; letter-spacing: -.03em; }
+.legal .updated { margin: 18px 0 0; font: 12px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--mut); }
+.legal .summary { margin: 36px 0 12px; padding: 24px 26px; border-radius: 22px; background: var(--paper-2); }
+.legal .summary p { margin: 0; font-size: 17px; }
+.legal h2 { margin: 52px 0 0; font-size: clamp(28px, 3.4vw, 38px); line-height: 1.1; }
+.legal h3 { margin: 28px 0 0; font: 600 17px var(--sans); }
+.legal p, .legal li { color: var(--ink-2); font-size: 16.5px; line-height: 1.7; }
+.legal p { margin: 14px 0 0; }
+.legal ul { margin: 14px 0 0; padding-left: 22px; }
+.legal li { margin: 6px 0; }
+.legal li::marker { color: var(--accent-ink); }
+.legal strong { color: var(--ink); }
+.legal a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 3px; }
+@media (max-width: 560px) { .legal .wrap { padding-top: 40px; padding-bottom: 80px; } .legal .summary { padding: 18px 20px; } }
